@@ -29,3 +29,4 @@ def teste_calcular_media_com_parametro_sem_erro(entrada, situacao_esperada):
     resultado = calcular_media(entrada)
 
     assert resultado == situacao_esperada
+
